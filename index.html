@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo | Estevão Duarte</title>
+    <style>
+        :root {
+            --azul: #155fa0;
+            --azul-escuro: #123b63;
+            --azul-claro: #eaf3fb;
+            --branco: #ffffff;
+            --cinza: #5b6670;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: var(--azul-claro);
+            color: #263238;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        .curriculo {
+            width: min(900px, calc(100% - 32px));
+            margin: 32px auto;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            background: var(--branco);
+            box-shadow: 0 8px 30px rgba(18, 59, 99, 0.16);
+        }
+
+        .perfil {
+            padding: 40px 28px;
+            background: var(--azul-escuro);
+            color: var(--branco);
+        }
+
+        .conteudo {
+            padding: 40px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2rem;
+            line-height: 1.2;
+            text-transform: uppercase;
+        }
+
+        .cargo {
+            margin: 8px 0 28px;
+            color: #aedaff;
+            font-weight: bold;
+        }
+
+        h2 {
+            margin: 0 0 12px;
+            padding-bottom: 7px;
+            border-bottom: 3px solid var(--azul);
+            color: var(--azul-escuro);
+            font-size: 1.15rem;
+            text-transform: uppercase;
+        }
+
+        .perfil h2 {
+            margin-top: 24px;
+            border-bottom-color: #aedaff;
+            color: var(--branco);
+        }
+
+        section {
+            margin-bottom: 24px;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .habilidades {
+            list-style: none;
+            padding: 0;
+        }
+
+        .habilidades li {
+            margin: 8px 0;
+            padding: 7px 10px;
+            border-left: 4px solid #aedaff;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        @media (max-width: 700px) {
+            .curriculo {
+                grid-template-columns: 1fr;
+                margin: 16px auto;
+            }
+
+            .perfil,
+            .conteudo {
+                padding: 28px;
+            }
+        }
+
+        @media print {
+            body {
+                background: var(--branco);
+            }
+
+            .curriculo {
+                width: 100%;
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="curriculo">
+        <aside class="perfil">
+            <h1>Estevão Duarte</h1>
+            <p class="cargo">Desenvolvedor Full Stack</p>
+
+            <section>
+                <h2>Contato</h2>
+                <p>Rio de Janeiro, RJ</p>
+                <p>Disponível para oportunidades</p>
+            </section>
+
+            <section>
+                <h2>Habilidades</h2>
+                <ul class="habilidades">
+                    <li>Python</li>
+                    <li>HTML e CSS</li>
+                    <li>Lógica de programação</li>
+                </ul>
+            </section>
+        </aside>
+
+        <div class="conteudo">
+            <section>
+                <h2>Sobre mim</h2>
+                <p>Estudante de programação em Python no Senac RJ, com interesse em desenvolvimento de sistemas e construção de aplicações web.</p>
+            </section>
+
+            <section>
+                <h2>Formação</h2>
+                <p><strong>Programação em Python</strong></p>
+                <p>Senac RJ — curso em andamento</p>
+            </section>
+
+            <section>
+                <h2>Objetivo profissional</h2>
+                <p>Atuar na área de tecnologia como desenvolvedor, aplicando conhecimentos de programação e evoluindo continuamente com projetos práticos.</p>
+            </section>
+
+            <section>
+                <h2>Qualificações</h2>
+                <ul>
+                    <li>Conhecimentos em desenvolvimento web</li>
+                    <li>Interesse em desenvolvimento back-end e full stack</li>
+                    <li>Aprendizado contínuo e trabalho em equipe</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
